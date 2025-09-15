@@ -1,0 +1,11 @@
+How to Use
+
+Connect 4 hobby servos to pins 2,3,4,5 (PWM outputs).
+
+Connect 4 stepper drivers (A4988, DRV8825, etc.) with STEP/DIR pins to 6/7, 8/9, 10/11, 12/13.
+
+Open Serial Monitor at 115200 baud.
+
+Send CSV lines like:
+6,4, 6,4, 6,4, 6,4
+7,3, 7,3, 7,3, 7,3
