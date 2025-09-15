@@ -5,7 +5,7 @@ robot horse building project
 ## moving files and software to github for traking
 
 ## Project start
-This all started.. like 20 years ago my little sister watned a horse so I though yeah robot horse. needless to say I have not made alot of progress but tech as come so far so fast that I think I can realisticly build it now
+This all started.. like 20 years ago my little sister watned a horse so I though yeah robot horse. needless to say I have not made a lot of progress but tech as come so far so fast that I think I can realisticly build it now
 
 ## how this is broken up
 
