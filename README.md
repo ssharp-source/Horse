@@ -9,7 +9,7 @@ This all started.. like 20 years ago my little sister watned a horse so I though
 
 ## how this is broken up
 
-## cult version
+## colt version
 proof of concept version. made from 20x20 aluminum and 3d printed parts with servos, capstain and linear actuwators. three folders with hardware (HW) software (SW) and simulations (SIM)
 
 ### HW 
